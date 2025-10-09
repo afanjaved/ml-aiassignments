@@ -1,8 +1,13 @@
-# Ignore everything
+# Ignore everything except gitignore
 *
-
-# But not these files/folders
 !.gitignore
+
+# Explicitly include assignment folders
 !Assignment1and2/
 !assignment3/
 !assignment4/
+
+# Unignore all files inside these folders
+!Assignment1and2/**
+!assignment3/**
+!assignment4/**
